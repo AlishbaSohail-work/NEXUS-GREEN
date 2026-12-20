@@ -1,0 +1,6 @@
+body{margin:0;background:#eef6f0;color:#12301f;font:500 16px/1.6 Nunito,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 18px 60px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:28px 0 6px;color:#0e5a30}
+.u{font-family:'Noto Naskh Arabic',serif;direction:rtl;text-align:right;line-height:2}
+.card{background:#fff;border-radius:16px;padding:16px 18px;box-shadow:0 4px 18px rgba(16,60,32,.08);margin-top:18px}
+small,.m{color:#5d6f64}a{color:#1f8f45;font-weight:800}
